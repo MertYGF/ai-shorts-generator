@@ -1,0 +1,7 @@
+google-genai
+faster-whisper
+yt-dlp
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

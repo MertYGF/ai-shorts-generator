@@ -1,0 +1,10 @@
+{
+  "kanal_adi": "XFC Games",
+  "logo_yolu": "assets/xfc_logo.png",
+  "kesit_sayisi": 15,
+  "tarama_suresi_dk": 90,
+  "min_sure_sn": 25,
+  "max_sure_sn": 55,
+  "whisper_model": "small",
+  "cikti_klasoru": "cikti"
+}

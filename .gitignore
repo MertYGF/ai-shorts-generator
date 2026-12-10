@@ -1,0 +1,10 @@
+.env
+cikti/
+temp/
+__pycache__/
+*.mp4
+*.mp3
+*.srt
+*.ass
+client_secret*.json
+token.json
