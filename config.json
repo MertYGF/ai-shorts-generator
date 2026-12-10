@@ -1,6 +1,6 @@
 {
-  "kanal_adi": "XFC Games",
-  "logo_yolu": "assets/xfc_logo.png",
+  "kanal_adi": "Kanal Adınız",
+  "logo_yolu": "assets/logo.png",
   "kesit_sayisi": 15,
   "tarama_suresi_dk": 90,
   "min_sure_sn": 25,
